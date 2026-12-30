@@ -1,0 +1,16 @@
+Malmod für Minecraft 26.4 (Fabric)
+
+Bauen:
+1. JDK 25 installieren.
+2. Ordner in IntelliJ IDEA als Gradle-Projekt öffnen (nutzt Gradle 9.8.0), dann Task "build" ausführen.
+3. build/libs/malmod-1.0.0.jar zusammen mit der Fabric API (0.169.2+26.4 oder neuer) in den mods-Ordner legen.
+
+Bedienung:
+- Beim ersten Start wird resourcepacks/malmod erzeugt (kurz warten, Ressourcen laden neu).
+- In der Welt: M öffnet den Maleditor.
+- Linksklick malt, Rechtsklick nimmt eine Farbe auf, Mausrad scrollt die Liste.
+- Letztes Palettenfeld = transparent.
+- "Fertig" oder Esc speichert und lädt die Texturen neu.
+
+Neu anfangen: Ordner resourcepacks/malmod löschen (alle Bilder gehen verloren)
+und davor das Paket im Spiel deaktivieren.
